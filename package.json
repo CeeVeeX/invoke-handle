@@ -1,0 +1,67 @@
+{
+  "name": "invoke-handle",
+  "type": "module",
+  "version": "0.0.1",
+  "description": "A simple, type-safe IPC layer for Node.js child_process, replicating Electron’s ipcMain.handle and ipcRenderer.invoke.",
+  "author": "Cee Vee X <ceeveex@hotmail.com>",
+  "license": "MIT",
+  "funding": "https://github.com/sponsors/ceeveex",
+  "homepage": "https://github.com/ceeveex/invoke-handle#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ceeveex/invoke-handle.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ceeveex/invoke-handle/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "keywords": [
+    "ipc",
+    "invoke",
+    "handle",
+    "node",
+    "electron"
+  ],
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "typesVersions": {
+    "*": {
+      "*": [
+        "./dist/*",
+        "./dist/index.d.ts"
+      ]
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "lint": "eslint .",
+    "test": "vitest ",
+    "typecheck": "tsc --noEmit",
+    "release": "tsup && npm publish"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@antfu/eslint-config": "^2.18.1",
+    "@swc/core": "^1.7.0",
+    "@types/node": "^20.12.12",
+    "eslint": "^9.3.0",
+    "tsup": "^8.1.0",
+    "typescript": "^5.4.5",
+    "vite": "^5.4.1",
+    "vitest": "^2.1.1"
+  }
+}
